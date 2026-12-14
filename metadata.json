@@ -1,0 +1,6 @@
+{
+  "name": "Royal Ace",
+  "description": "Virtual casino lounge featuring themed slot games, poker tables, daily bonus wheel, and streak rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

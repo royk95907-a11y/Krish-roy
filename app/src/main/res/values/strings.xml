@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Royal Ace</string>
+
+    <!-- Navigation -->
+    <string name="nav_lobby">লবি</string>
+    <string name="nav_slots">স্লটস</string>
+    <string name="nav_poker">পোকার</string>
+    <string name="nav_rewards">রিওয়ার্ডস</string>
+
+    <!-- Common / Wallet -->
+    <string name="virtual_chips_disclaimer">শুধুমাত্র বিনোদনের জন্য ভার্চুয়াল কয়েন — কোনো আসল টাকা নেই</string>
+    <string name="coins_label">কয়েন</string>
+    <string name="bonus_spins_label">বোনাস স্পিন</string>
+    <string name="vip_level_format">VIP %d</string>
+    <string name="claim_now">সংগ্রহ করুন</string>
+    <string name="claimed_label">সংগৃহীত</string>
+    <string name="close_label">বন্ধ করুন</string>
+    <string name="play_now">খেলুন</string>
+    <string name="back_label">ফিরুন</string>
+    <string name="refill_free_coins">৫০০ ফ্রি কয়েন রিফিল</string>
+
+    <!-- Lobby -->
+    <string name="lobby_welcome_subtitle">রয়্যাল মন্টে কার্লো লাউঞ্জ</string>
+    <string name="lobby_hero_title">রয়্যাল জ্যাকপট ও পোকার ক্লাব</string>
+    <string name="lobby_hero_desc">প্রতি ২৪ ঘণ্টায় ফ্রি কয়েন ও বোনাস স্পিন জিতুন</string>
+    <string name="lobby_daily_ready">দৈনিক বোনাস প্রস্তুত!</string>
+    <string name="lobby_daily_countdown">পরবর্তী বোনাস: %s</string>
+    <string name="section_featured_slots">জনপ্রিয় স্লট গেমস</string>
+    <string name="section_poker_tables">পোকার টেবিল</string>
+    <string name="section_player_stats">আপনার পারফরম্যান্স</string>
+
+    <!-- Slots -->
+    <string name="slots_hub_title">স্লট ক্যাসিনো</string>
+    <string name="slots_hub_subtitle">৩টি ইউনিক থিম ও বিশাল জ্যাকপট</string>
+    <string name="spin_button">স্পিন করুন</string>
+    <string name="use_bonus_spin">বোনাস স্পিন (%d)</string>
+    <string name="auto_spin">অটো</string>
+    <string name="stop_auto">থামান</string>
+    <string name="bet_amount">বাজি</string>
+    <string name="last_win">সর্বশেষ জয়</string>
+    <string name="paytable_title">পে-টেবিল ও নিয়ম</string>
+    <string name="insufficient_coins">পর্যাপ্ত কয়েন নেই! রিফিল বা বোনাস নিন</string>
+
+    <!-- Poker -->
+    <string name="poker_hub_title">রয়্যাল পোকার ক্লাব</string>
+    <string name="poker_hub_subtitle">টেক্সাস হোল্ডেম ও ভিডিও পোকার</string>
+    <string name="hand_rankings_title">পোকার হ্যান্ড র‍্যাঙ্কিং</string>
+    <string name="holdem_title">টেক্সাস হোল্ডেম বনাম ডিলার</string>
+    <string name="video_poker_title">জ্যাকস অর বেটার ভিডিও পোকার</string>
+    <string name="poker_deal">ডিল করুন</string>
+    <string name="poker_check">চেক</string>
+    <string name="poker_call">কল</string>
+    <string name="poker_raise">রেইজ</string>
+    <string name="poker_fold">ফোল্ড</string>
+    <string name="poker_draw">ড্র করুন</string>
+    <string name="poker_new_hand">নতুন হ্যান্ড</string>
+    <string name="poker_hold_tag">রাখা হয়েছে</string>
+
+    <!-- Rewards -->
+    <string name="rewards_title">ডেইলি বোনাস ও রিওয়ার্ডস</string>
+    <string name="daily_login_title">২৪-ঘণ্টার ডেইলি লগইন বোনাস</string>
+    <string name="daily_login_subtitle">প্রতিদিন অ্যাপ খুললেই ফ্রি কয়েন ও বোনাস স্পিন</string>
+    <string name="lucky_wheel_title">লাকি বোনাস হুইল</string>
+    <string name="spin_wheel_btn">হুইল ঘোরান</string>
+    <string name="missions_title">দৈনিক মিশন ও পুরস্কার</string>
+    <string name="history_title">সাম্প্রতিক লেনদেন</string>
+</resources>
